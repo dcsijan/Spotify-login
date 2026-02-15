@@ -1,0 +1,97 @@
+syntax = "proto3";
+
+package com.magnakod.emulator.proto.generated.clientToken;
+
+message SPClient {
+  optional int32 int_value = 1;
+  optional DeviceInfo deviceInfo = 2;
+}
+
+message DeviceInfo {
+  optional string app_version = 1;
+  optional string device_id = 2;
+  optional Field3 field3 = 3;
+}
+
+message Field3 {
+  optional Field3Inner field3 = 1;
+  optional string app_version2 = 2;
+}
+
+message Field3Inner {
+  optional Field3DoubleInner inner = 1;
+}
+
+message Field3DoubleInner {
+  optional InnerNumbers inner_number = 1;
+  optional string unknown_str_val = 2;
+  optional int32 unknown_int_val = 3;
+  optional string os_sdk = 4;
+  optional string os_sdk_repeat = 5;
+  optional string os_type = 6;
+  optional string unknown_text = 7;
+  optional int32 unknown_int_val2 = 8;
+}
+
+message InnerNumbers {
+  optional int32 first_num = 1;
+  optional int32 first_num2 = 2;
+  optional int32 first_num3 = 3;
+  optional int32 first_num4 = 4;
+  optional int32 first_num5 = 5;
+}
+
+message SPClientTokenResponse {
+  optional int32 unknown_int_val = 1;
+  optional ResponseClientToken client_token = 3;
+}
+
+message ResponseClientToken {
+  optional string client_token = 1;
+  optional ClientTokenSub client_token_sub = 2;
+}
+
+message ClientTokenSub {
+  optional int32 unknown_int_value = 1;
+  optional ClientTokenSubInner sub_inner = 4;
+}
+
+message ClientTokenSubInner {
+  optional int32 unknown_int_value = 1;
+  optional string unknown_token = 2;
+}
+
+message SPClientWithToken {
+  optional int32 unknown_int_val = 1;
+  optional TokenInfo token_info = 3;
+}
+
+message TokenInfo {
+  optional string client_token = 1;
+  optional TokenInfoInner token_inner = 2;
+}
+
+message TokenInfoInner {
+  optional int32 unknown_int_val = 1;
+  optional TokenInfoInnerSub token_sub = 4;
+}
+
+message TokenInfoInnerSub {
+  optional string unknown_token = 1;
+}
+
+message SPClientWithTokenResponse {
+  optional int32 unknown_int_val = 1;
+  optional WithTokenResponseClientToken client_token = 2;
+}
+
+message WithTokenResponseClientToken {
+  optional string client_token = 1;
+  optional uint32 unknown_int_val = 2;
+  optional uint32 unknown_int_val2 = 3;
+  optional Domain domain = 4;
+}
+
+message Domain {
+  optional string domain = 1;
+}
